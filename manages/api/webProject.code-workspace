@@ -1,0 +1,15 @@
+{
+  "folders": [
+	{
+		"name": "webProject",
+		"path": "../../../../Users/km/Documents/webProject"
+	},
+	{
+		"name": "htdocs",
+		"path": "../.."
+	}
+],
+  "settings": {
+    "liveServer.settings.port": 5501
+  }
+}
